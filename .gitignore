@@ -1,0 +1,11 @@
+/build/
+.DS_Store
+__pycache__/
+*.zip
+/Resources/*.png
+/Resources/*.icns
+/Resources/*.wav
+/Resources/*.webp
+/Artwork/*.png
+/Artwork/*.pdf
+/Tools/Field/*.pcm

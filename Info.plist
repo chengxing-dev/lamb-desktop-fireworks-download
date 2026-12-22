@@ -1,0 +1,12 @@
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>小羊桌面烟花</string>
+<key>CFBundleName</key><string>小羊桌面烟花</string>
+<key>CFBundleExecutable</key><string>Startide</string>
+<key>CFBundleIdentifier</key><string>local.startide.village</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>40</string>
+<key>CFBundleShortVersionString</key><string>3.6</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleIconFile</key><string>Lamb</string>
+<key>LSMultipleInstancesProhibited</key><true/>
+</dict></plist>

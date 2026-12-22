@@ -1,0 +1,28 @@
+小羊桌面烟花 1.9 | 烟花现场录音与授权
+适用于本应用、源码中的剪辑素材、混音音效及配套试听文件。再分发时请保留此说明。
+Audio sources on Freesound. Edited from public HQ MP3 previews, downmixed, filtered, trimmed, pitch-shifted and layered with other field recordings. The authors do not endorse this project.
+
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+• jppi_Stu — sw_Fireworks_Mortar_01.wav (2012)
+  https://freesound.org/people/jppi_Stu/sounds/161685/
+  thump / mortar — 发射声、礼花弹炸响及尾声
+• Dan_AudioFile — Fireworks, single, large, distant, long echo .mono.wav (2022)
+  https://freesound.org/people/Dan_AudioFile/sounds/616286/
+  boom — 远距离低沉爆声和自然混响
+
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+• Rudmer_Rotteveel — Whistle and Explosion Single_Firework (2016)
+  https://freesound.org/people/Rudmer_Rotteveel/sounds/336008/
+  whistle / snap — 火箭哨声与单发爆响
+• Rudmer_Rotteveel — Sharp Explosion Weird_Natural_reverb (2016)
+  https://freesound.org/people/Rudmer_Rotteveel/sounds/336009/
+  crack — 短促爆响与自然回声
+• surrey_film — Distant Fireworks.aif (2009)
+  https://freesound.org/people/surrey_film/sounds/83292/
+  forest — 英格兰林地远处的烟花回声
+• j1987 — Firecracker (2012)
+  https://freesound.org/people/j1987/sounds/140711/
+  pops — 连续爆裂声
+
+Tools/Field contains edited excerpts in mono signed 16-bit little-endian PCM, 44100 Hz.
+Tools/Fireworks.cpp renders rise, peony, gold, cluster, heart, orbit, rings, cast and ink. The countdown pulse uses the filtered thump excerpt from jppi_Stu.
